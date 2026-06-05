@@ -1,0 +1,5 @@
+torch>=2.1.0
+numpy>=1.24.0
+# mamba-ssm is optional for structural evaluation, but required for latency profiling
+mamba-ssm>=1.1.0
+causal-conv1d>=1.1.0
